@@ -21,11 +21,8 @@ build:
 
 requirements:
   build:
-    # on non-unix, ghc brings its own mingw toolchain
-    - if: unix
-      then:
-        - ${{ compiler('c') }}
-        - ${{ stdlib('c') }}
+    - ${{ compiler('c') }}
+    - ${{ stdlib('c') }}
     # ghc calls <triple>-clang++ for C++ sources; ghc does not pull it in
     - if: linux
       then:
