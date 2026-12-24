@@ -16,10 +16,16 @@ docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 gmp:
 - '6'
+libarchive:
+- '3.8'
 libffi:
 - '3.7'
 libiconv:
 - '1'
+liblzma_devel:
+- '5'
+ncurses:
+- '6'
 target_platform:
 - linux-aarch64
 zlib:
